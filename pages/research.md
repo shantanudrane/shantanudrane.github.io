@@ -83,7 +83,7 @@ and Security, Vol. 7, No. 6, pp. 1825--1840, December 2012. ([link](https://arxi
 
 This research was concerned with efficient machine learning operations on high-dimensional signals, such as 
 images and videos. The philosophy is to map high-dimensional signals into a low-dimensional vector space 
-such that some aspects of the signal geometry are preserved without necessarily targetting faithful recovery
+such that some aspects of the signal geometry are preserved without necessarily targeting faithful recovery
 of the signals themselves. Most of the work that we have done so far has centered around distance-preserving 
 embeddings based on the Johnson-Lindenstrauss Lemma. Particularly, to communicate the signal embeddings from 
 a client to a database server, it is necessary to first quantize them. We have extended the Johnson-Lindenstrauss 
