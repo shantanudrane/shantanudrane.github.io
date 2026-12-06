@@ -3,8 +3,9 @@ layout: page
 title: about
 description: Shantanu Rane is a researcher in security and privacy. 
 ---
+I am a security researcher at Lawrence Livermore National Laboratory.
 
-I conduct fundamental and applied research in cryptography, security, privacy, machine learning and AI. Most of my recent work was funded through grants from DARPA and other US government agencies.
+I conduct fundamental and applied research in cryptography, distributed security, formal methods, machine learning/AI, and privacy. My research has been funded through grants from DARPA and other US government agencies.
 
 I have a Ph.D. from [Stanford University](https://www.stanford.edu) and a Masters degree from [The University of Minnesota, Minneapolis](https://www.umn.edu), both in electrical engineering. I attended college in India, where I received my undergraduate degree in Instrumentation and Control Engineering at [Pune University](https://beta.unipune.ac.in).
 
