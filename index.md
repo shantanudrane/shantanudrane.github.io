@@ -11,7 +11,7 @@ I have a Ph.D. from [Stanford University](https://www.stanford.edu) and a Master
 
 I have previously worked at the [National Center for Radio Astrophysics](https://www.ncra.tifr.res.in) (Tata Institute of Fundamental Research, Pune); Mitsubishi Electric Research Laboratories ([MERL](http://www.merl.com)) in Cambridge, MA; [Xerox PARC](https://en.wikipedia.org/wiki/PARC_(company)) in Palo Alto, CA; and [SRI International](https://www.sri.com) in Menlo Park, CA. 
 
-[Short Academic CV](assets/docs/2026-12-Shantanu-Rane-Brief-Academic-CV.pdf) \| [IEEE biography](pages/ieeebio.md) \| [google scholar](https://scholar.google.com/citations?user=vE8fYtIAAAAJ&hl=en) \| [linkedin](https://www.linkedin.com/in/shantanu-rane-research/) <br/>
+[Brief CV](assets/docs/2026-12-Shantanu-Rane-Brief-Academic-CV.pdf) \| [IEEE biography](pages/ieeebio.md) \| [google scholar](https://scholar.google.com/citations?user=vE8fYtIAAAAJ&hl=en) \| [linkedin](https://www.linkedin.com/in/shantanu-rane-research/) <br/>
 
 ---
 
